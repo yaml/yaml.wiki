@@ -8,10 +8,11 @@ http://blogs.perl.org/users/tinita/2018/01/introduction-to-yaml-schemas-and-tags
 { "key with more than 1024 characters": "value" }
 ```
 
-## No Space required after Colon in Flow Mappings
+## No Space required after Colon (when key is quoted) in Flow Mappings
 
 ```
-{ "key":"value" }
+- { "key":"value" }
+- { "key":value }
 ```
 
 ## Allow escaping Slash in double quoted Strings
