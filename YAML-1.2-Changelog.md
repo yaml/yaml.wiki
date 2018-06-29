@@ -20,3 +20,28 @@ http://blogs.perl.org/users/tinita/2018/01/introduction-to-yaml-schemas-and-tags
 ```
 "unescaped / slash": "escaped \/ slash"
 ```
+
+## Explicit document end marker is always needed before a directive
+
+In 1.1 this was allowed:
+```
+--- "foo"
+%YAML 1.1
+--- bar
+```
+
+It was not allowed for plain scalars, though:
+```
+--- foo
+%YAML 1.1
+--- bar
+```
+
+In 1.2, you always have to add `...`:
+
+```
+--- foo
+...
+%YAML 1.1
+--- bar
+```
