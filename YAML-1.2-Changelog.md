@@ -1,27 +1,27 @@
-## Types -> Schema
+## 1) Types -> Schema
 
 http://blogs.perl.org/users/tinita/2018/01/introduction-to-yaml-schemas-and-tags.html
 
-## Removed Maximum Length of Mapping Keys in Flow Mappings
+## 2) Removed Maximum Length of Mapping Keys in Flow Mappings
 
 ```
 { "key with more than 1024 characters": "value" }
 ```
 
-## No Space required after Colon (when key is quoted) in Flow Mappings
+## 3) No Space required after Colon (when key is quoted) in Flow Mappings
 
 ```
 - { "key":"value" }
 - { "key":value }
 ```
 
-## Allow escaping Slash in double quoted Strings
+## 4) Allow escaping Slash in double quoted Strings
 
 ```
 "unescaped / slash": "escaped \/ slash"
 ```
 
-## Explicit document end marker is always needed before a directive
+## 5) Explicit document end marker is always needed before a directive
 
 In 1.1 this was allowed:
 ```
@@ -46,7 +46,7 @@ In 1.2, you always have to add `...`:
 --- bar
 ```
 
-## Directives are not global anymore
+## 6) Directives are not global anymore
 
 TODO
 
