@@ -1,6 +1,7 @@
 ## 1) Types -> Schema
 
-http://blogs.perl.org/users/tinita/2018/01/introduction-to-yaml-schemas-and-tags.html
+* https://perlpunk.github.io/yaml-test-schema/schemas.html
+* http://blogs.perl.org/users/tinita/2018/01/introduction-to-yaml-schemas-and-tags.html
 
 ## 2) Removed Maximum Length of Mapping Keys in Flow Mappings
 
