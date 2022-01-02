@@ -1,3 +1,10 @@
+The changes between YAML versions can be found in this socument: https://yaml.org/spec/1.2.2/ext/changes/
+
+***
+
+For history, below you can find a list I started to collect all changes:
+
+
 ## 1) Types -> Schema
 
 * https://perlpunk.github.io/yaml-test-schema/schemas.html
