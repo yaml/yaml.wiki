@@ -6,9 +6,9 @@ He is also created the [YAMLScript](https://yamlscript.org) programming language
 
 ### Contact Info
 
-```
+<pre>
 name:   Ingy döt Net
 email:  ingy@ingy.net
-github: https://github.com/ingydotnet
-matrix: https://matrix.to/#/@ingy:yaml.io
-```
+github: <a href="https://github.com/ingydotnet">https://github.com/ingydotnet</a>
+matrix: <a href="https://matrix.to/#/@ingy:yaml.io">https://matrix.to/#/@ingy:yaml.io</a>
+</pre>
