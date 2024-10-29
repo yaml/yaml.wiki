@@ -11,4 +11,5 @@ name:   Ingy döt Net
 email:  ingy@ingy.net
 github: <a href="https://github.com/ingydotnet">https://github.com/ingydotnet</a>
 matrix: <a href="https://matrix.to/#/@ingy:yaml.io">https://matrix.to/#/@ingy:yaml.io</a>
+IRC: <a href="https://web.libera.chat/#yaml">https://web.libera.chat/#yaml</a>
 </pre>
