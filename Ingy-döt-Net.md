@@ -10,6 +10,7 @@ He is also created the [YAMLScript](https://yamlscript.org) programming language
 name:   Ingy döt Net
 email:  ingy@ingy.net
 github: <a href="https://github.com/ingydotnet">https://github.com/ingydotnet</a>
+linkedin : <a href="https://www.linkedin.com/in/ingydotnet/">https://www.linkedin.com/in/ingydotnet/</a>
 matrix: <a href="https://matrix.to/#/@ingy:yaml.io">https://matrix.to/#/@ingy:yaml.io</a>
-IRC: <a href="https://web.libera.chat/#yaml">https://web.libera.chat/#yaml</a>
+IRC:    <a href="https://web.libera.chat/#yaml">https://web.libera.chat/#yaml</a>
 </pre>
