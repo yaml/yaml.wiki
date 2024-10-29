@@ -1,6 +1,6 @@
 Ingy döt Net is one of the inventors of the [YAML](https://yaml.org) data language, and currently leads the YAML design team.
 
-He is also created the [YAMLScript](https://yamlscript.org) programming language.
+He also created the [YAMLScript](https://yamlscript.org) programming language.
 
 
 
